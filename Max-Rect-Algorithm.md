@@ -207,10 +207,10 @@ for(var i:int = 0; i<imageArray.length; ++i)
 + MaxRectPacker(width:Number, height:Number)  
 생성자의 매개변수는 사각형을 쌓을 캔버스의 최초 크기이다. 
 
-+quickInsert(width:Number, height:Number):Rectangle
++ quickInsert(width:Number, height:Number):Rectangle
 퀵인서트 메소드를 통해 삽입될 이미지의 높이와 너비를 받아오고, 적절한 위치값이 담긴 Rectangle을 반환한다.
 
-+quickFindPositionForNewNodeBestAreaFit(width:Number, height:Number):Rectangle 
++ quickFindPositionForNewNodeBestAreaFit(width:Number, height:Number):Rectangle 
 적절한 위치 값이 담긴 Rectangle을 반환하는 메소드이다.
 
   
