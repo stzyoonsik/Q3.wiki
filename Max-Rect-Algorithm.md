@@ -212,4 +212,3 @@ for(var i:int = 0; i<imageArray.length; ++i)
 
 +quickFindPositionForNewNodeBestAreaFit(width:Number, height:Number):Rectangle 
 적절한 위치 값이 담긴 Rectangle을 반환하는 메소드이다.
-freeRectangles에 담긴 모든 사각형을 검사하며, 
