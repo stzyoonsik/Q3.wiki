@@ -45,3 +45,4 @@ private function buildLoader():void
 ~~~
 urlArray에 담긴 파일명을 가진 파일을 로드하고, 이벤트 리스너에 등록한다.  
 각각의 파일은 로딩이 성공했다면, onLoaderComplete를 호출하고, 실패했다면 onLoaderFailed를 호출한다.
+Loader로 가져올수 있는 파일의 종류는 jpg, png, gif(not animation), swf등이 있다.
