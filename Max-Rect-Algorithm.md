@@ -213,14 +213,17 @@ for(var i:int = 0; i<imageArray.length; ++i)
 +quickFindPositionForNewNodeBestAreaFit(width:Number, height:Number):Rectangle 
 적절한 위치 값이 담긴 Rectangle을 반환하는 메소드이다.
 
-
-![](http://i.imgur.com/mbmOhPh.png)
+  
+  
+  
+  
+![](http://i.imgur.com/U0pvnVM.png)  
 첫 번째 이미지를 0,0에 삽입한다.  
 남은 공간  
 freeRectangles[0] = (x=0, y=302, w=1024, h=722)   
 freeRectangles[1] = (x=540, y=0, w=484, h=1024)   
 
-![](http://i.imgur.com/NtOiGff.png)
+![](http://i.imgur.com/pGH0jRm.png)  
 첫 번째 이미지 삽입 후 남은 공간과, 두번째 삽입될 이미지의 width, height를 비교한 후   
 적절한 공간(540,0)에 삽입한다.  
 남은 공간  
@@ -228,9 +231,9 @@ freeRectangles[0] = (x=0, y=302, w=1024, h=722)
 freeRectangles[1] = (x=540, y=257, w=484, h=767)  
 freeRectangles[2] = (x=744, y=0, w=280, h=1024)    
 
-![](http://i.imgur.com/RT4PlCM.png)
+![](http://i.imgur.com/ZgFOuUL.png)  
 첫 번째 이미지 삽입 후 남은 공간과, 두번째 삽입될 이미지의 width, height를 비교한 후   
-적절한 공간(540,0)에 삽입한다.  
+적절한 공간(540,257)에 삽입한다.  
 남은 공간  
 **freeRectangles[0] = (x=0, y=415, w=1024, h=609)**  
 **freeRectangles[1] = (x=0, y=302, w=540, h=722)**  
@@ -240,4 +243,4 @@ freeRectangles[4] = (x=859, y=257, w=165, h=767)
 **freeRectangles[5] = (x=744, y=0, w=280, h=257)**  
 freeRectangles[6] = (x=744, y=415, w=280, h=609)  
 **freeRectangles[7] = (x=859, y=0, w=165, h=1024)**  
-**볼드**처리되지 않은 Rectangle은 삭제된다.
+**볼드**처리되지 않은 불필요한 Rectangle은 삭제된다.
