@@ -203,3 +203,5 @@ for(var i:int = 0; i<imageArray.length; ++i)
 }
 ~~~
 와 같이 사용한다.
+
+
