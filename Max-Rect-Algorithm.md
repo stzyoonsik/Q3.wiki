@@ -184,8 +184,7 @@ package
 	}
 }
 ~~~
-+ MaxRectPacker(width:Number, height:Number)  
-생성자의 매개변수는 사각형을 쌓을 캔버스의 크기이다.
+
 
 ~~~
 var canvas:BitmapData = new BitmapData(MAX_WIDTH, MAX_HEIGHT, false);
@@ -205,3 +204,12 @@ for(var i:int = 0; i<imageArray.length; ++i)
 와 같이 사용한다.
 
 
++ MaxRectPacker(width:Number, height:Number)  
+생성자의 매개변수는 사각형을 쌓을 캔버스의 최초 크기이다. 
+
++quickInsert(width:Number, height:Number):Rectangle
+퀵인서트 메소드를 통해 삽입될 이미지의 높이와 너비를 받아오고, 적절한 위치값이 담긴 Rectangle을 반환한다.
+
++quickFindPositionForNewNodeBestAreaFit(width:Number, height:Number):Rectangle 
+적절한 위치 값이 담긴 Rectangle을 반환하는 메소드이다.
+freeRectangles에 담긴 모든 사각형을 검사하며, 
